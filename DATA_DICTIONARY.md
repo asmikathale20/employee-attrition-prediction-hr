@@ -1,0 +1,1 @@
+See PROJECT_GUIDE for units and target. One row/EmployeeID; Department/JobRole are intentionally aligned in this toy data so independent effects cannot be inferred. OverTime is Yes/No; Attrition is evaluation target, never a feature. Split is supplied for reproducible development.
